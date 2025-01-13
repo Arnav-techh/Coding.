@@ -1,2 +1,1 @@
-# Testing
-nice dream
+This file is for testing the code
